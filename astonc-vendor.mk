@@ -6,6 +6,14 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/oneplus/astonc
 
 PRODUCT_COPY_FILES += \
+    vendor/oneplus/astonc/proprietary/odm/etc/camera/model/license.lic:$(TARGET_COPY_OUT_ODM)/etc/camera/model/license.lic \
+    vendor/oneplus/astonc/proprietary/odm/etc/camera/license_release_fdc.lic:$(TARGET_COPY_OUT_ODM)/etc/camera/license_release_fdc.lic \
+    vendor/oneplus/astonc/proprietary/odm/etc/camera/singleblur/license_release.license:$(TARGET_COPY_OUT_ODM)/etc/camera/singleblur/license_release.license \
+    vendor/oneplus/astonc/proprietary/odm/firmware/iris7p.fw:$(TARGET_COPY_OUT_ODM)/firmware/iris7p.fw \
+    vendor/oneplus/astonc/proprietary/odm/firmware/iris7p_ccf1.fw:$(TARGET_COPY_OUT_ODM)/firmware/iris7p_ccf1.fw \
+    vendor/oneplus/astonc/proprietary/odm/firmware/iris7p_ccf2.fw:$(TARGET_COPY_OUT_ODM)/firmware/iris7p_ccf2.fw \
+    vendor/oneplus/astonc/proprietary/odm/firmware/iris7p_ccf3.fw:$(TARGET_COPY_OUT_ODM)/firmware/iris7p_ccf3.fw \
+    vendor/oneplus/astonc/proprietary/odm/firmware/pxlw_i7p_vtdr6130_fhd_plus_vid.fw:$(TARGET_COPY_OUT_ODM)/firmware/pxlw_i7p_vtdr6130_fhd_plus_vid.fw \
     vendor/oneplus/astonc/proprietary/odm/etc/acdbdata/Audio_Parameter_Version.txt:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Audio_Parameter_Version.txt \
     vendor/oneplus/astonc/proprietary/odm/etc/acdbdata/FTM/acdb_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/acdb_cal.acdb \
     vendor/oneplus/astonc/proprietary/odm/etc/acdbdata/FTM/workspaceFileXml.qwsp:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/FTM/workspaceFileXml.qwsp \
@@ -1210,6 +1218,10 @@ PRODUCT_PACKAGES += \
     libOPLUSMotionDetection \
     libOPLUS_SCPortrait \
     libOplusPDCore \
+    libOplusSecurity \
+    libsdk_sr_ref \
+    sr_models \
+    sr_ref_models \
     libOpo_awb \
     libPerfectColor \
     libPerfectlyClearCruxOpt \
