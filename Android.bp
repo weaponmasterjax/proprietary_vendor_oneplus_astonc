@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/oneplus/astonc",
         "hardware/oplus",
         "hardware/pixelworks/interfaces",
         "hardware/qcom-caf/sm8550",
@@ -7669,6 +7670,7 @@ cc_prebuilt_library_shared {
                 "libexif-jpeg-aps",
                 "libextendfile",
                 "libalog",
+                "libapsfixup",
                 "libc++",
                 "libc",
                 "libm",
